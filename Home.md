@@ -5,3 +5,6 @@
 **あなたの名前を入力して診断するボタンを押してください。**
 
 [こちらのリンクから遊べます](https://shokiyokota.github.io/diagnosisGame/diagnosisGame.html)
+
+ # 診断結果
+[Results]()
