@@ -2,4 +2,6 @@
 
 ## 使い方
 
-あなたの名前を入力して診断するボタンを押してください。
+**あなたの名前を入力して診断するボタンを押してください。**
+
+[こちらのリンクから遊べます](https://shokiyokota.github.io/diagnosisGame/diagnosisGame.html)
