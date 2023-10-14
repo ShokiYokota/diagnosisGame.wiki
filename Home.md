@@ -7,4 +7,4 @@
 [こちらのリンクから遊べます](https://shokiyokota.github.io/diagnosisGame/diagnosisGame.html)
 
  # 診断結果
-[Results]()
+[Results](https://github.com/ShokiYokota/diagnosisGame/wiki/Results)
